@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="104" viewBox="0 0 900 104" fill="none">
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="900" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050304" />
+      <stop offset="50%" stop-color="#17050c" />
+      <stop offset="100%" stop-color="#050304" />
+    </linearGradient>
+    <linearGradient id="fFoil" x1="-900" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6d0f23" stop-opacity="0" />
+      <stop offset="28%" stop-color="#9b1c35" />
+      <stop offset="50%" stop-color="#ffd1d9" />
+      <stop offset="72%" stop-color="#9b1c35" />
+      <stop offset="100%" stop-color="#6d0f23" stop-opacity="0" />
+      <animateTransform attributeName="gradientTransform" type="translate" from="-380 0" to="380 0" dur="4.8s" repeatCount="indefinite" />
+    </linearGradient>
+    <radialGradient id="fGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(450 96) scale(380 86)">
+      <stop offset="0%" stop-color="#9b1c35" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#050304" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <style>
+    .tw { animation: tw 3.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .tw2 { animation: tw 4.2s ease-in-out 1.2s infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes tw { 0%, 100% { opacity: 0.25; transform: scale(0.8); } 50% { opacity: 1; transform: scale(1.2); } }
+  </style>
+
+  <rect width="900" height="104" rx="14" fill="url(#fBg)" stroke="#9b1c35" stroke-opacity="0.45" stroke-width="1" />
+  <rect width="900" height="104" rx="14" fill="url(#fGlow)" />
+  <rect x="40" y="0" width="820" height="2" fill="url(#fFoil)" />
+
+  <g transform="translate(110 50)" class="tw">
+    <path d="M0 -7 L1.6 -1.6 L7 0 L1.6 1.6 L0 7 L-1.6 1.6 L-7 0 L-1.6 -1.6 Z" fill="#ffd1d9" />
+  </g>
+  <g transform="translate(790 50)" class="tw2">
+    <path d="M0 -7 L1.6 -1.6 L7 0 L1.6 1.6 L0 7 L-1.6 1.6 L-7 0 L-1.6 -1.6 Z" fill="#d9566f" />
+  </g>
+
+  <text x="450" y="46" text-anchor="middle" fill="#f7eff1" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16.5">
+    "Turning manual chaos into intelligent, automated systems."
+  </text>
+  <text x="450" y="74" text-anchor="middle" fill="#b3a2a8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" letter-spacing="0.09em">
+    ✦ AREESHA SALEEM · AI AUTOMATION ENGINEER · AREESHA-SALEEM.GITHUB.IO ✦
+  </text>
+</svg>

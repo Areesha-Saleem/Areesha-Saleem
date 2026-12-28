@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="148" viewBox="0 0 900 148" fill="none">
+  <defs>
+    <linearGradient id="pBg" x1="0" y1="0" x2="196" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0e0609" />
+      <stop offset="100%" stop-color="#18050c" />
+    </linearGradient>
+    <linearGradient id="pLine" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6d0f23" stop-opacity="0.4" />
+      <stop offset="50%" stop-color="#d9566f" />
+      <stop offset="100%" stop-color="#6d0f23" stop-opacity="0.4" />
+    </linearGradient>
+  </defs>
+  <style>
+    .step { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; letter-spacing: 0.1em; fill: #d9566f; }
+    .ttl { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; font-size: 14.5px; font-weight: 700; fill: #f7eff1; }
+    .dsc { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; font-size: 11.4px; fill: #b3a2a8; }
+    .hdr { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; letter-spacing: 0.12em; fill: #ffd1d9; fill-opacity: 0.78; }
+  </style>
+
+  <!-- Subtle eyebrow -->
+  <text x="450" y="14" text-anchor="middle" class="hdr">HOW I TURN MANUAL WORKFLOWS INTO AUTONOMOUS SYSTEMS</text>
+
+  <!-- Connector lines -->
+  <line x1="196" y1="86" x2="234" y2="86" stroke="url(#pLine)" stroke-width="1.6" stroke-dasharray="4 4" />
+  <line x1="430" y1="86" x2="468" y2="86" stroke="url(#pLine)" stroke-width="1.6" stroke-dasharray="4 4" />
+  <line x1="664" y1="86" x2="702" y2="86" stroke="url(#pLine)" stroke-width="1.6" stroke-dasharray="4 4" />
+
+  <!-- Animated traveling data packets -->
+  <circle r="3.4" cy="86" fill="#ffd1d9">
+    <animate attributeName="cx" values="196;234;196" dur="2.1s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.1s" repeatCount="indefinite" />
+  </circle>
+  <circle r="3.4" cy="86" fill="#ffd1d9">
+    <animate attributeName="cx" values="430;468;430" dur="2.1s" begin="0.7s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.1s" begin="0.7s" repeatCount="indefinite" />
+  </circle>
+  <circle r="3.4" cy="86" fill="#ffd1d9">
+    <animate attributeName="cx" values="664;702;664" dur="2.1s" begin="1.4s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.1s" begin="1.4s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Step 1: Audit -->
+  <g transform="translate(0 28)">
+    <rect width="196" height="114" rx="14" fill="url(#pBg)" stroke="#9b1c35" stroke-opacity="0.55" stroke-width="1" />
+    <circle cx="28" cy="28" r="12" fill="#3a0812" stroke="#d9566f" stroke-opacity="0.65" stroke-width="1" />
+    <text x="28" y="31.5" text-anchor="middle" class="step" font-size="9.5" fill="#ffd1d9">01</text>
+    <text x="50" y="32" class="step">DISCOVER</text>
+    <text x="18" y="61" class="ttl">Audit &amp; Map</text>
+    <text x="18" y="81" class="dsc">Pinpoint bottlenecks, data</text>
+    <text x="18" y="96" class="dsc">sources &amp; ROI quick wins.</text>
+  </g>
+
+  <!-- Step 2: Architect -->
+  <g transform="translate(234 28)">
+    <rect width="196" height="114" rx="14" fill="url(#pBg)" stroke="#9b1c35" stroke-opacity="0.55" stroke-width="1" />
+    <circle cx="28" cy="28" r="12" fill="#3a0812" stroke="#d9566f" stroke-opacity="0.65" stroke-width="1" />
+    <text x="28" y="31.5" text-anchor="middle" class="step" font-size="9.5" fill="#ffd1d9">02</text>
+    <text x="50" y="32" class="step">DESIGN</text>
+    <text x="18" y="61" class="ttl">Architect Stack</text>
+    <text x="18" y="81" class="dsc">Pair n8n, LLMs, APIs &amp;</text>
+    <text x="18" y="96" class="dsc">clean TypeScript interfaces.</text>
+  </g>
+
+  <!-- Step 3: Automate -->
+  <g transform="translate(468 28)">
+    <rect width="196" height="114" rx="14" fill="url(#pBg)" stroke="#9b1c35" stroke-opacity="0.55" stroke-width="1" />
+    <circle cx="28" cy="28" r="12" fill="#3a0812" stroke="#d9566f" stroke-opacity="0.65" stroke-width="1" />
+    <text x="28" y="31.5" text-anchor="middle" class="step" font-size="9.5" fill="#ffd1d9">03</text>
+    <text x="50" y="32" class="step">BUILD</text>
+    <text x="18" y="61" class="ttl">Automate &amp; Test</text>
+    <text x="18" y="81" class="dsc">Ship resilient agents with</text>
+    <text x="18" y="96" class="dsc">retries, guardrails &amp; QA.</text>
+  </g>
+
+  <!-- Step 4: Scale -->
+  <g transform="translate(702 28)">
+    <rect width="196" height="114" rx="14" fill="url(#pBg)" stroke="#d9566f" stroke-opacity="0.7" stroke-width="1" />
+    <circle cx="28" cy="28" r="12" fill="#3a0812" stroke="#ffd1d9" stroke-opacity="0.75" stroke-width="1" />
+    <text x="28" y="31.5" text-anchor="middle" class="step" font-size="9.5" fill="#ffd1d9">04</text>
+    <text x="50" y="32" class="step">DEPLOY</text>
+    <text x="18" y="61" class="ttl">Ship &amp; Scale</text>
+    <text x="18" y="81" class="dsc">Monitor KPIs, iterate fast</text>
+    <text x="18" y="96" class="dsc">&amp; deliver 24/7 uptime.</text>
+  </g>
+</svg>

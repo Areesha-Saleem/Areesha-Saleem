@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="332" viewBox="0 0 900 332" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="288" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0e0609" />
+      <stop offset="100%" stop-color="#1a060d" />
+    </linearGradient>
+    <linearGradient id="cardStroke" x1="0" y1="0" x2="288" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9b1c35" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#d9566f" stop-opacity="0.45" />
+    </linearGradient>
+    <linearGradient id="iconBg" x1="0" y1="0" x2="34" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3a0812" />
+      <stop offset="100%" stop-color="#6d0f23" />
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0" y1="0" x2="100" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9b1c35" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffd1d9" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#9b1c35" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .num { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; fill: #d9566f; letter-spacing: 0.09em; }
+    .ttl { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; font-size: 15.2px; font-weight: 700; fill: #f7eff1; }
+    .dsc { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; font-size: 12px; fill: #b3a2a8; }
+    .tag { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9.8px; fill: #ffd1d9; }
+    .bob { animation: bob 4s ease-in-out infinite; }
+    @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-1.8px); } }
+  </style>
+
+  <!-- CARD 1: AI Workflow Automation -->
+  <g transform="translate(0 0)">
+    <rect width="288" height="156" rx="15" fill="url(#cardBg)" stroke="url(#cardStroke)" stroke-width="1" />
+    <rect x="18" y="0" width="90" height="2" rx="1" fill="url(#shimmer)">
+      <animate attributeName="x" values="16;182;16" dur="5.2s" repeatCount="indefinite" />
+    </rect>
+    <rect x="18" y="18" width="34" height="34" rx="9" fill="url(#iconBg)" stroke="#d9566f" stroke-opacity="0.5" stroke-width="1" />
+    <!-- Workflow Nodes Icon -->
+    <g transform="translate(26 26)" class="bob" stroke="#ffd1d9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <circle cx="3" cy="9" r="2.2" />
+      <circle cx="15" cy="3.5" r="2.2" />
+      <circle cx="15" cy="14.5" r="2.2" />
+      <path d="M5.2 8.1 L12.8 4.4" />
+      <path d="M5.2 9.9 L12.8 13.6" />
+    </g>
+    <text x="64" y="33" class="num">01 · AUTOMATION</text>
+    <text x="64" y="47" class="ttl" font-size="13.5">Workflow Pipelines</text>
+    <text x="18" y="79" class="dsc">End-to-end n8n orchestrations, CRM sync,</text>
+    <text x="18" y="96" class="dsc">smart email digests &amp; zero-touch ops.</text>
+    <rect x="18" y="118" width="252" height="22" rx="6" fill="#3a0812" fill-opacity="0.65" stroke="#9b1c35" stroke-opacity="0.35" stroke-width="0.8" />
+    <text x="28" y="133" class="tag">n8n · OpenAI API · Webhooks · REST</text>
+  </g>
+
+  <!-- CARD 2: Voice & Lead AI Agents -->
+  <g transform="translate(306 0)">
+    <rect width="288" height="156" rx="15" fill="url(#cardBg)" stroke="url(#cardStroke)" stroke-width="1" />
+    <rect x="18" y="0" width="90" height="2" rx="1" fill="url(#shimmer)">
+      <animate attributeName="x" values="182;16;182" dur="5.8s" repeatCount="indefinite" />
+    </rect>
+    <rect x="18" y="18" width="34" height="34" rx="9" fill="url(#iconBg)" stroke="#d9566f" stroke-opacity="0.5" stroke-width="1" />
+    <!-- Voice / Audio Wave Icon -->
+    <g transform="translate(26 26)" stroke="#ffd1d9" stroke-width="1.6" stroke-linecap="round">
+      <line x1="2" y1="7" x2="2" y2="11" />
+      <line x1="6" y1="4" x2="6" y2="14" />
+      <line x1="10" y1="2" x2="10" y2="16" />
+      <line x1="14" y1="5" x2="14" y2="13" />
+      <line x1="17.5" y1="7.5" x2="17.5" y2="10.5" />
+    </g>
+    <text x="64" y="33" class="num">02 · AGENTS &amp; VOICE</text>
+    <text x="64" y="47" class="ttl" font-size="13.5">LLM &amp; Voice AI Agents</text>
+    <text x="18" y="79" class="dsc">24/7 inbound/outbound voice agents,</text>
+    <text x="18" y="96" class="dsc">lead follow-ups &amp; proposal generators.</text>
+    <rect x="18" y="118" width="252" height="22" rx="6" fill="#3a0812" fill-opacity="0.65" stroke="#9b1c35" stroke-opacity="0.35" stroke-width="0.8" />
+    <text x="28" y="133" class="tag">Twilio · ElevenLabs · Flowise · WABA</text>
+  </g>
+
+  <!-- CARD 3: Ads Automation -->
+  <g transform="translate(612 0)">
+    <rect width="288" height="156" rx="15" fill="url(#cardBg)" stroke="url(#cardStroke)" stroke-width="1" />
+    <rect x="18" y="0" width="90" height="2" rx="1" fill="url(#shimmer)">
+      <animate attributeName="x" values="16;182;16" dur="6.2s" repeatCount="indefinite" />
+    </rect>
+    <rect x="18" y="18" width="34" height="34" rx="9" fill="url(#iconBg)" stroke="#d9566f" stroke-opacity="0.5" stroke-width="1" />
+    <!-- Target / Radar Icon -->
+    <g transform="translate(26 26)" stroke="#ffd1d9" stroke-width="1.5" fill="none">
+      <circle cx="9" cy="9" r="7" />
+      <circle cx="9" cy="9" r="3.5" />
+      <circle cx="9" cy="9" r="1" fill="#ffd1d9" />
+    </g>
+    <text x="64" y="33" class="num">03 · ADS AUTOMATION</text>
+    <text x="64" y="47" class="ttl" font-size="13.5">Paid Media Intelligence</text>
+    <text x="18" y="79" class="dsc">Automated tracking across Meta, TikTok,</text>
+    <text x="18" y="96" class="dsc">LinkedIn &amp; Google for winning creatives.</text>
+    <rect x="18" y="118" width="252" height="22" rx="6" fill="#3a0812" fill-opacity="0.65" stroke="#9b1c35" stroke-opacity="0.35" stroke-width="0.8" />
+    <text x="28" y="133" class="tag">Meta · TikTok · LinkedIn · Google Ads</text>
+  </g>
+
+  <!-- CARD 4: SEO Automation -->
+  <g transform="translate(0 174)">
+    <rect width="288" height="156" rx="15" fill="url(#cardBg)" stroke="url(#cardStroke)" stroke-width="1" />
+    <rect x="18" y="0" width="90" height="2" rx="1" fill="url(#shimmer)">
+      <animate attributeName="x" values="182;16;182" dur="5.6s" repeatCount="indefinite" />
+    </rect>
+    <rect x="18" y="18" width="34" height="34" rx="9" fill="url(#iconBg)" stroke="#d9566f" stroke-opacity="0.5" stroke-width="1" />
+    <!-- Search / Spark Icon -->
+    <g transform="translate(26 26)" stroke="#ffd1d9" stroke-width="1.6" stroke-linecap="round" fill="none">
+      <circle cx="8" cy="8" r="5.5" />
+      <line x1="12.2" y1="12.2" x2="16.5" y2="16.5" />
+    </g>
+    <text x="64" y="33" class="num">04 · SEO AUTOMATION</text>
+    <text x="64" y="47" class="ttl" font-size="13.5">SEO &amp; AI Search Suite</text>
+    <text x="18" y="79" class="dsc">Automated SERP, robots.txt &amp; llms.txt</text>
+    <text x="18" y="96" class="dsc">audits, subdomain &amp; tech-stack recon.</text>
+    <rect x="18" y="118" width="252" height="22" rx="6" fill="#3a0812" fill-opacity="0.65" stroke="#9b1c35" stroke-opacity="0.35" stroke-width="0.8" />
+    <text x="28" y="133" class="tag">SERP · llms.txt · DNS · Fingerprinting</text>
+  </g>
+
+  <!-- CARD 5: Marketing Automation & Data -->
+  <g transform="translate(306 174)">
+    <rect width="288" height="156" rx="15" fill="url(#cardBg)" stroke="url(#cardStroke)" stroke-width="1" />
+    <rect x="18" y="0" width="90" height="2" rx="1" fill="url(#shimmer)">
+      <animate attributeName="x" values="16;182;16" dur="6s" repeatCount="indefinite" />
+    </rect>
+    <rect x="18" y="18" width="34" height="34" rx="9" fill="url(#iconBg)" stroke="#d9566f" stroke-opacity="0.5" stroke-width="1" />
+    <!-- Analytics Bar Icon -->
+    <g transform="translate(26 26)" stroke="#ffd1d9" stroke-width="1.6" stroke-linecap="round" fill="none">
+      <line x1="3" y1="15" x2="3" y2="9" />
+      <line x1="8" y1="15" x2="8" y2="5" />
+      <line x1="13" y1="15" x2="13" y2="7" />
+      <polyline points="2,7 7.5,2.5 12,4.5 16.5,1.5" />
+    </g>
+    <text x="64" y="33" class="num">05 · MARKETING &amp; ML</text>
+    <text x="64" y="47" class="ttl" font-size="13.5">Growth, Data &amp; Vision AI</text>
+    <text x="18" y="79" class="dsc">Marketing analytics, OCR/CNN pipelines,</text>
+    <text x="18" y="96" class="dsc">SQL warehouses &amp; Power BI dashboards.</text>
+    <rect x="18" y="118" width="252" height="22" rx="6" fill="#3a0812" fill-opacity="0.65" stroke="#9b1c35" stroke-opacity="0.35" stroke-width="0.8" />
+    <text x="28" y="133" class="tag">Python · PyTorch · PySpark · Power BI</text>
+  </g>
+
+  <!-- CARD 6: Product Engineering -->
+  <g transform="translate(612 174)">
+    <rect width="288" height="156" rx="15" fill="url(#cardBg)" stroke="url(#cardStroke)" stroke-width="1" />
+    <rect x="18" y="0" width="90" height="2" rx="1" fill="url(#shimmer)">
+      <animate attributeName="x" values="182;16;182" dur="5.4s" repeatCount="indefinite" />
+    </rect>
+    <rect x="18" y="18" width="34" height="34" rx="9" fill="url(#iconBg)" stroke="#d9566f" stroke-opacity="0.5" stroke-width="1" />
+    <!-- Code Icon -->
+    <g transform="translate(26 26)" stroke="#ffd1d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <polyline points="6,4 1.5,9 6,14" />
+      <polyline points="12,4 16.5,9 12,14" />
+      <line x1="10.2" y1="3" x2="7.8" y2="15" />
+    </g>
+    <text x="64" y="33" class="num">06 · ENGINEERING</text>
+    <text x="64" y="47" class="ttl" font-size="13.5">Full-Stack AI Products</text>
+    <text x="18" y="79" class="dsc">Clean React/TypeScript dashboards,</text>
+    <text x="18" y="96" class="dsc">REST APIs, ERP modules &amp; rapid MVPs.</text>
+    <rect x="18" y="118" width="252" height="22" rx="6" fill="#3a0812" fill-opacity="0.65" stroke="#9b1c35" stroke-opacity="0.35" stroke-width="0.8" />
+    <text x="28" y="133" class="tag">React · TypeScript · Node.js · Vite</text>
+  </g>
+</svg>

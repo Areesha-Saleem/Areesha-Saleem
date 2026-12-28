@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="92" viewBox="0 0 900 92" fill="none">
+  <defs>
+    <linearGradient id="kpiBg" x1="0" y1="0" x2="213" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0e0609" />
+      <stop offset="100%" stop-color="#19050c" />
+    </linearGradient>
+    <linearGradient id="kpiVal" x1="0" y1="0" x2="120" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f7eff1" />
+      <stop offset="100%" stop-color="#ffd1d9" />
+    </linearGradient>
+    <linearGradient id="kpiLine" x1="0" y1="0" x2="213" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9b1c35" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#d9566f" />
+      <stop offset="100%" stop-color="#9b1c35" stop-opacity="0.2" />
+    </linearGradient>
+  </defs>
+  <style>
+    .val { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; font-size: 26px; font-weight: 800; fill: url(#kpiVal); }
+    .lbl { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; letter-spacing: 0.08em; fill: #b3a2a8; }
+    .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; font-size: 11px; fill: #d9566f; }
+  </style>
+
+  <!-- KPI 1 -->
+  <g transform="translate(0 0)">
+    <rect width="213" height="90" rx="14" fill="url(#kpiBg)" stroke="#9b1c35" stroke-opacity="0.45" stroke-width="1" />
+    <text x="106.5" y="42" text-anchor="middle" class="val">20+</text>
+    <text x="106.5" y="61" text-anchor="middle" class="lbl">PROJECTS DELIVERED</text>
+    <text x="106.5" y="76" text-anchor="middle" class="sub">AI · SEO · Full-Stack</text>
+    <rect x="24" y="88" width="165" height="2" rx="1" fill="url(#kpiLine)" />
+  </g>
+
+  <!-- KPI 2 -->
+  <g transform="translate(229 0)">
+    <rect width="213" height="90" rx="14" fill="url(#kpiBg)" stroke="#9b1c35" stroke-opacity="0.45" stroke-width="1" />
+    <text x="106.5" y="42" text-anchor="middle" class="val">7+</text>
+    <text x="106.5" y="61" text-anchor="middle" class="lbl">AUTOMATION TOOLS</text>
+    <text x="106.5" y="76" text-anchor="middle" class="sub">SEO · Ads · Marketing</text>
+    <rect x="24" y="88" width="165" height="2" rx="1" fill="url(#kpiLine)" />
+  </g>
+
+  <!-- KPI 3 -->
+  <g transform="translate(458 0)">
+    <rect width="213" height="90" rx="14" fill="url(#kpiBg)" stroke="#9b1c35" stroke-opacity="0.45" stroke-width="1" />
+    <text x="106.5" y="42" text-anchor="middle" class="val">24/7</text>
+    <text x="106.5" y="61" text-anchor="middle" class="lbl">AUTONOMOUS EXECUTION</text>
+    <text x="106.5" y="76" text-anchor="middle" class="sub">Production n8n &amp; LLMs</text>
+    <rect x="24" y="88" width="165" height="2" rx="1" fill="url(#kpiLine)" />
+  </g>
+
+  <!-- KPI 4 -->
+  <g transform="translate(687 0)">
+    <rect width="213" height="90" rx="14" fill="url(#kpiBg)" stroke="#9b1c35" stroke-opacity="0.45" stroke-width="1" />
+    <text x="106.5" y="42" text-anchor="middle" class="val">★ 2×</text>
+    <text x="106.5" y="61" text-anchor="middle" class="lbl">BEST INTERN AWARD</text>
+    <text x="106.5" y="76" text-anchor="middle" class="sub">Digifloat · LACAS</text>
+    <rect x="24" y="88" width="165" height="2" rx="1" fill="url(#kpiLine)" />
+  </g>
+</svg>

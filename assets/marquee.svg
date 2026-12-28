@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="44" viewBox="0 0 900 44" fill="none">
+  <defs>
+    <linearGradient id="stripBg" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050304" />
+      <stop offset="50%" stop-color="#15050b" />
+      <stop offset="100%" stop-color="#050304" />
+    </linearGradient>
+    <linearGradient id="edgeFadeLeft" x1="0" y1="0" x2="80" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050304" />
+      <stop offset="100%" stop-color="#050304" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="edgeFadeRight" x1="820" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050304" stop-opacity="0" />
+      <stop offset="100%" stop-color="#050304" />
+    </linearGradient>
+    <clipPath id="marqClip">
+      <rect x="0" y="0" width="900" height="44" rx="10" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mText {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11.5px;
+      letter-spacing: 0.1em;
+      fill: #f7eff1;
+    }
+    .mDot { fill: #d9566f; }
+  </style>
+
+  <g clip-path="url(#marqClip)">
+    <rect width="900" height="44" rx="10" fill="url(#stripBg)" stroke="#9b1c35" stroke-opacity="0.38" stroke-width="1" />
+    <g>
+      <text y="26" class="mText">
+        <tspan x="0">AI AUTOMATION</tspan>
+        <tspan class="mDot">  ✦  </tspan>
+        <tspan>SEO AUTOMATION</tspan>
+        <tspan class="mDot">  ✦  </tspan>
+        <tspan>ADS AUTOMATION</tspan>
+        <tspan class="mDot">  ✦  </tspan>
+        <tspan>MARKETING AUTOMATION</tspan>
+        <tspan class="mDot">  ✦  </tspan>
+        <tspan>n8n &amp; LLM AGENTS</tspan>
+        <tspan class="mDot">  ✦  </tspan>
+        <tspan>VOICE AI</tspan>
+        <tspan class="mDot">  ✦  </tspan>
+        <tspan>TYPESCRIPT &amp; REACT</tspan>
+        <tspan class="mDot">  ✦  </tspan>
+        <tspan>AI AUTOMATION</tspan>
+        <tspan class="mDot">  ✦  </tspan>
+        <tspan>SEO AUTOMATION</tspan>
+        <tspan class="mDot">  ✦  </tspan>
+        <tspan>ADS AUTOMATION</tspan>
+        <tspan class="mDot">  ✦  </tspan>
+        <tspan>MARKETING AUTOMATION</tspan>
+        <tspan class="mDot">  ✦  </tspan>
+        <tspan>n8n &amp; LLM AGENTS</tspan>
+        <tspan class="mDot">  ✦  </tspan>
+        <tspan>VOICE AI</tspan>
+        <tspan class="mDot">  ✦  </tspan>
+        <tspan>TYPESCRIPT &amp; REACT</tspan>
+        <tspan class="mDot">  ✦  </tspan>
+      </text>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-980 0" dur="22s" repeatCount="indefinite" />
+    </g>
+    <rect x="0" y="0" width="80" height="44" fill="url(#edgeFadeLeft)" />
+    <rect x="820" y="0" width="80" height="44" fill="url(#edgeFadeRight)" />
+  </g>
+</svg>

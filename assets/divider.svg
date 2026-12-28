@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="28" viewBox="0 0 900 28" fill="none">
+  <defs>
+    <linearGradient id="divBase" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6d0f23" stop-opacity="0" />
+      <stop offset="20%" stop-color="#9b1c35" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#d9566f" stop-opacity="0.9" />
+      <stop offset="80%" stop-color="#9b1c35" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#6d0f23" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="pulseBeam" x1="0" y1="0" x2="120" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffd1d9" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffd1d9" stop-opacity="1" />
+      <stop offset="100%" stop-color="#ffd1d9" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <style>
+    .gem { animation: gemPulse 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes gemPulse {
+      0%, 100% { transform: scale(0.92); opacity: 0.85; }
+      50% { transform: scale(1.16); opacity: 1; }
+    }
+  </style>
+  <rect x="0" y="13.25" width="900" height="1.5" fill="url(#divBase)" />
+  <rect x="-120" y="12.75" width="120" height="2.5" rx="1.25" fill="url(#pulseBeam)">
+    <animate attributeName="x" from="-120" to="900" dur="3.8s" repeatCount="indefinite" />
+  </rect>
+  <circle cx="450" cy="14" r="11" fill="#050304" stroke="#9b1c35" stroke-opacity="0.5" stroke-width="1" />
+  <path class="gem" d="M450 6.5 L452 12 L457.5 14 L452 16 L450 21.5 L448 16 L442.5 14 L448 12 Z" fill="#ffd1d9" />
+</svg>
